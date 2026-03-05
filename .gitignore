@@ -1,0 +1,16 @@
+node_modules
+.next
+dist
+coverage
+.env
+.env.*
+!.env.example
+uploads
+*.log
+*.tmp
+*.tsbuildinfo
+pnpm-lock.yaml
+npm-debug.log*
+yarn-error.log*
+/.idea
+/.vscode

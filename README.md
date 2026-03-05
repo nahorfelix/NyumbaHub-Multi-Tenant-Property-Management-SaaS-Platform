@@ -1,5 +1,7 @@
 # Cloud-Native Multi-Tenant Property Management SaaS
 
+[![CI](https://github.com/nahorfelix/NyumbaHub-Multi-Tenant-Property-Management-SaaS-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/nahorfelix/NyumbaHub-Multi-Tenant-Property-Management-SaaS-Platform/actions/workflows/ci.yml)
+
 Production-oriented SaaS starter for landlords, tenants, and administrators with strict tenant isolation, role-based authorization, and a public property marketplace.
 
 ## Showcase Screenshot
@@ -62,36 +64,6 @@ Production-oriented SaaS starter for landlords, tenants, and administrators with
 - Track reset-password requests in logs
 - Platform usage metrics
 - System audit logs
-
-## Project Structure
-
-```text
-apps/
-  api/      # Express API + migration scripts + tenant-isolated routes
-  web/      # Next.js public site + auth + role dashboard
-docker-compose.yml
-.github/workflows/ci.yml
-```
-
-## Local Setup
-
-1. Start PostgreSQL:
-   - `docker compose up -d postgres`
-2. API setup:
-   - `cd apps/api`
-   - `copy .env.example .env` (Windows) or `cp .env.example .env`
-   - `npm install`
-   - `npm run db:migrate`
-   - `npm run db:seed`
-   - `npm run dev`
-3. Web setup:
-   - `cd apps/web`
-   - `copy .env.example .env.local` (Windows) or `cp .env.example .env.local`
-   - `npm install`
-   - `npm run dev`
-
-Public site: `http://localhost:3000`  
-API health: `http://localhost:4000/health`
 
 Default seeded admin:
 
